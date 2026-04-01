@@ -1,6 +1,6 @@
-## Hi there people 👋
+## Hi there people 👋😀
 
-<I am an IT Professional focused on system administration, infrastructure optimization, and streamlining workflows. 
+I am an IT Professional focused on system administration, infrastructure optimization, and streamlining workflows. 
 
 🚀 Core Focus
 
