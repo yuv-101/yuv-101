@@ -8,7 +8,7 @@ Virtualization & Containers: Docker, Docker Compose, Vmware.
 
 Infrastructure: Self-hosted mail servers , VPS management, and network security.
 
-Operating Systems: Power user of Linux (Debian/Ubuntu/RHEL).
+Operating Systems: Power user of Linux (Ubuntu/Arch).
 
 
 🌱 Exploring
