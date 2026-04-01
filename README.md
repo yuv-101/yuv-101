@@ -1,16 +1,25 @@
-## Hi there 👋
+## Hi there people 👋
 
-<!--
-**yuv-101/yuv-101** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<I am an IT Professional focused on system administration, infrastructure optimization, and streamlining workflows. 
 
-Here are some ideas to get you started:
+🚀 Core Focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Virtualization & Containers: Docker, Docker Compose, Vmware.
+
+Infrastructure: Self-hosted mail servers , VPS management, and network security.
+
+Operating Systems: Power user of Linux (Debian/Ubuntu/RHEL).
+
+
+🌱 Exploring
+
+Advanced cloud computing tools
+
+AI Integration in Daily IT Operations
+
+📫 How to reach me
+
+LinkedIn:www.linkedin.com/in/yuval-kazaz
+
+Email: yuvalkazaz10@gmail.com
+
